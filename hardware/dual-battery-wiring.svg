@@ -250,11 +250,6 @@
 <polyline points="135,410 260,410" fill="none" stroke="#bc3030" stroke-width="4" stroke-linejoin="round"/>
 <polyline points="135,440 260,440" fill="none" stroke="#30343b" stroke-width="4" stroke-linejoin="round"/>
 <text x="197" y="486" font-family="Malgun Gothic, sans-serif" font-size="20" font-weight="700" fill="#17212b" text-anchor="middle">XT60 상대 커넥터 결합</text>
-<polyline points="260,410 365,410 365,520" fill="none" stroke="white" stroke-width="11" stroke-linejoin="round"/>
-<polyline points="260,410 365,410 365,520" fill="none" stroke="#bc3030" stroke-width="6" stroke-linejoin="round"/>
-<rect x="353" y="520" width="24" height="65" fill="white" stroke="#bc3030" stroke-width="2"/>
-<polyline points="365,520 365,585" fill="none" stroke="#bc3030" stroke-width="3" stroke-linejoin="round"/>
-<text x="300" y="558" font-family="Malgun Gothic, sans-serif" font-size="20" font-weight="700" fill="#bc3030" text-anchor="end">F1 5A</text>
 <text x="55" y="642" font-family="Malgun Gothic, sans-serif" font-size="24" font-weight="700" fill="#17212b" text-anchor="start">전원 연결</text>
 <text x="55" y="685" font-family="Malgun Gothic, sans-serif" font-size="21" font-weight="400" fill="#17212b" text-anchor="start">배터리 → 보유 DC 케이블</text>
 <text x="55" y="725" font-family="Malgun Gothic, sans-serif" font-size="21" font-weight="400" fill="#17212b" text-anchor="start">→ 보드 DC 잭</text>
@@ -264,8 +259,8 @@
 <text x="55" y="929" font-family="Malgun Gothic, sans-serif" font-size="21" font-weight="400" fill="#17212b" text-anchor="start">J8/1 VIN · 미연결</text>
 <text x="55" y="997" font-family="Malgun Gothic, sans-serif" font-size="20" font-weight="700" fill="#17212b" text-anchor="start">보드 DC 잭 최대 5A.</text>
 <text x="55" y="1037" font-family="Malgun Gothic, sans-serif" font-size="20" font-weight="400" fill="#17212b" text-anchor="start">보드·서보·엔코더 합산.</text>
-<polyline points="365,585 365,1275 1203,1275 1203,1241" fill="none" stroke="white" stroke-width="11" stroke-linejoin="round"/>
-<polyline points="365,585 365,1275 1203,1275 1203,1241" fill="none" stroke="#bc3030" stroke-width="6" stroke-linejoin="round"/>
+<polyline points="260,410 365,410 365,1275 1203,1275 1203,1241" fill="none" stroke="white" stroke-width="11" stroke-linejoin="round"/>
+<polyline points="260,410 365,410 365,1275 1203,1275 1203,1241" fill="none" stroke="#bc3030" stroke-width="6" stroke-linejoin="round"/>
 <polyline points="260,440 315,440 315,600 30,600 30,1300 1229,1300 1229,1241" fill="none" stroke="white" stroke-width="11" stroke-linejoin="round"/>
 <polyline points="260,440 315,440 315,600 30,600 30,1300 1229,1300 1229,1241" fill="none" stroke="#30343b" stroke-width="6" stroke-linejoin="round"/>
 <rect x="1208" y="1151" width="16" height="27" fill="#d7d9dc" stroke="#17212b" stroke-width="2"/>
@@ -287,13 +282,8 @@
 <text x="2645" y="675" font-family="Malgun Gothic, sans-serif" font-size="15" font-weight="400" fill="#17212b" text-anchor="middle">DXF 3S · 11.1V / 완충 12.6V</text>
 <polyline points="2209,693 2450,693" fill="none" stroke="white" stroke-width="11" stroke-linejoin="round"/>
 <polyline points="2209,693 2450,693" fill="none" stroke="#30343b" stroke-width="6" stroke-linejoin="round"/>
-<polyline points="2209,738 2370,738" fill="none" stroke="white" stroke-width="11" stroke-linejoin="round"/>
-<polyline points="2209,738 2370,738" fill="none" stroke="#bc3030" stroke-width="6" stroke-linejoin="round"/>
-<rect x="2370" y="729" width="52" height="18" fill="white" stroke="#bc3030" stroke-width="2"/>
-<polyline points="2370,738 2422,738" fill="none" stroke="#bc3030" stroke-width="3" stroke-linejoin="round"/>
-<polyline points="2422,738 2450,738" fill="none" stroke="white" stroke-width="11" stroke-linejoin="round"/>
-<polyline points="2422,738 2450,738" fill="none" stroke="#bc3030" stroke-width="6" stroke-linejoin="round"/>
-<text x="2397" y="773" font-family="Malgun Gothic, sans-serif" font-size="19" font-weight="700" fill="#bc3030" text-anchor="middle">F2 5A</text>
+<polyline points="2209,738 2450,738" fill="none" stroke="white" stroke-width="11" stroke-linejoin="round"/>
+<polyline points="2209,738 2450,738" fill="none" stroke="#bc3030" stroke-width="6" stroke-linejoin="round"/>
 <text x="2470" y="700" font-family="Malgun Gothic, sans-serif" font-size="20" font-weight="700" fill="#30343b" text-anchor="start">XT60 검정 · B-</text>
 <text x="2470" y="745" font-family="Malgun Gothic, sans-serif" font-size="20" font-weight="700" fill="#bc3030" text-anchor="start">XT60 빨강 · B+</text>
 <polyline points="821,824 1570,824 1570,650 1828,650" fill="none" stroke="white" stroke-width="9" stroke-linejoin="round"/>
@@ -351,7 +341,7 @@
 <text x="60" y="1756" font-family="Malgun Gothic, sans-serif" font-size="22" font-weight="400" fill="#17212b" text-anchor="start">엔코더 4입력은 INPUT_PULLUP + 인터럽트 사용. STM32가 집계하고 Ubuntu로 속도·누적 카운트를 전달.</text>
 <text x="60" y="1800" font-family="Malgun Gothic, sans-serif" font-size="21" font-weight="400" fill="#17212b" text-anchor="start">자동 저전압 차단 없음. A·B 배터리 각각 확인하고, 10.2V 이하에서는 주행 중지.</text>
 <text x="60" y="1844" font-family="Malgun Gothic, sans-serif" font-size="21" font-weight="400" fill="#17212b" text-anchor="start">사용 종료: 모터 정지 → B 분리 → Ubuntu 정상 종료 → A 분리.</text>
-<text x="60" y="1880" font-family="Malgun Gothic, sans-serif" font-size="18" font-weight="400" fill="#17212b" text-anchor="start">A의 3S는 Arduino 권장 전압 12/24V보다 낮을 수 있음. F1·F2는 배터리 가까운 +선에 설치. 실물 통전 전.</text>
+<text x="60" y="1880" font-family="Malgun Gothic, sans-serif" font-size="18" font-weight="400" fill="#17212b" text-anchor="start">A의 3S는 Arduino 권장 전압 12/24V보다 낮을 수 있음.</text>
 <polyline points="65,397 65,423" fill="none" stroke="white" stroke-width="9" stroke-linejoin="round"/>
 <polyline points="55,410 75,410" fill="none" stroke="#bc3030" stroke-width="6" stroke-linejoin="round"/>
 <path d="M 65 397 L 65 404 C 65 407.0 71 407.0 71 410 C 71 413.0 65 413.0 65 416 L 65 423" fill="none" stroke="white" stroke-width="9" stroke-linecap="butt" stroke-linejoin="round"/>
